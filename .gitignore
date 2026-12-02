@@ -1,0 +1,8 @@
+# 原始抓取文件（官网 HTML/PDF，版权敏感且体积大，不入库）
+raw/
+
+# 脚本产生的临时文件
+scripts/_prose_tmp/
+
+# macOS 系统文件
+.DS_Store
